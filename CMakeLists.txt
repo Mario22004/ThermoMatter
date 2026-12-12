@@ -19,3 +19,9 @@ option(TM_BUILD_TESTS      "Build GoogleTest tests"       ON)
 option(TM_BUILD_BENCHMARKS "Build C++ benchmarks"         OFF)
 
 add_subdirectory(src)
+
+
+if(TM_BUILD_TESTS)
+  enable_testing()
+  add_subdirectory(tests/cpp)
+endif()
