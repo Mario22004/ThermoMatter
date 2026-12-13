@@ -12,3 +12,8 @@ target_link_libraries(grid_test PRIVATE ThermoMatter::core GTest::gtest_main)
 
 include(GoogleTest)
 gtest_discover_tests(grid_test)
+
+
+add_executable(solver_test solver_test.cpp)
+target_link_libraries(solver_test PRIVATE ThermoMatter::core GTest::gtest_main)
+gtest_discover_tests(solver_test)
